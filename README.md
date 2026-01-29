@@ -1,0 +1,1 @@
+# Drawing-QR-Template-29-1-2026
